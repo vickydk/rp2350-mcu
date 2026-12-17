@@ -1,0 +1,7 @@
+out/
+__pycache__/
+*.csv
+.DS_Store
+.venv/
+firmware/
+.env
